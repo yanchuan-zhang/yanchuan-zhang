@@ -26,7 +26,7 @@ and solving practical problems.
 
 ### Featured Projects
 
-**[FlowWatch]([你的FlowWatch仓库链接](https://github.com/yanchuan-zhang/FlowWatch))**
+**[FlowWatch](https://github.com/yanchuan-zhang/FlowWatch)**
 
 A database-driven pipeline management dashboard built with Streamlit and MySQL.
 
